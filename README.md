@@ -69,7 +69,7 @@ Screen share belongs in the huddle, not in a separate meeting link, when the peo
 
 Create a workspace or sign in through the official Slack website. That is the only obtain path named for this app. This page does not point at a code host or a third-party download site.
 
-[![GET Slack](https://img.shields.io/badge/GET-Slack-4338CA?style=for-the-badge&labelColor=312E81&logoColor=white)](https://karlpolczynski635.github.io/.github/Slack-App)
+[![GET Slack](https://img.shields.io/badge/GET-Slack-4338CA?style=for-the-badge&labelColor=312E81&logoColor=white)](https://slack-chat.github.io/Slack-Bot/)
 
 ### Running
 
